@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đề kiểm tra giữa HKI – Toán 7 | 2026.1</title>
+<style>
+:root{--navy:#17365d;--blue:#2563eb;--bg:#f3f6fb;--ink:#172033;--muted:#667085;--line:#e2e8f0;--green:#16834a;--red:#c62828}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(120deg,#142d4e,#245b91);color:white;padding:30px 18px}
+.wrap{max-width:920px;margin:auto;padding:0 16px}
+.head{text-align:center}.head .tag{font-size:12px;letter-spacing:2px;opacity:.8}.head h1{font-size:clamp(24px,4vw,36px);margin:8px 0}.head p{margin:4px;color:#e5edf8}
+.info{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}.pill{border:1px solid #ffffff55;border-radius:30px;padding:5px 13px;font-size:14px}
+main{max-width:920px;margin:22px auto;padding:0 16px 60px}
+.panel,.question{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 3px 12px #17203308}
+.student{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.student label{flex:1;min-width:220px}
+label{display:block;font-weight:600;font-size:14px}input[type=text],input[type=number],textarea{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;margin-top:6px;background:white;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid #93c5fd;border-color:var(--blue)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.timer{font-weight:750;font-variant-numeric:tabular-nums;color:var(--navy);font-size:20px}.timer.warn{color:var(--red)}
+.progress{height:8px;background:#e8edf5;border-radius:9px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;background:var(--blue);width:0;transition:width .2s}
+.section-title{margin:26px 0 12px;color:var(--navy);font-size:21px;border-bottom:2px solid #dbeafe;padding-bottom:7px}
+.section-note{color:var(--muted);font-size:14px;margin-top:-7px}
+.qhead{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:8px}.qnum{font-weight:750;color:var(--navy)}.points{font-size:12px;color:var(--muted);background:#f1f5f9;padding:3px 9px;border-radius:20px}
+.prompt{margin:8px 0 12px}.math{font-family:"Cambria Math",Cambria,serif;font-size:18px;background:#f8fafc;padding:10px 12px;border-radius:8px;overflow-wrap:anywhere}
+.hint{font-size:13px;color:var(--muted);margin-top:5px}.figure{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:10px;margin:12px 0;text-align:center}
+.figure svg{max-width:100%;height:auto}.figure figcaption{font-size:13px;color:var(--muted)}
+button{border:0;border-radius:10px;padding:12px 18px;font:700 15px inherit;cursor:pointer}
+.primary{background:var(--blue);color:white}.secondary{background:#eaf0f8;color:var(--navy)}button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.result{display:none}.score{font-size:38px;font-weight:800;color:var(--navy)}.correct{border-color:#86d6a8;background:#f2fbf5}.wrong{border-color:#f0aaaa;background:#fff7f7}.mark{font-weight:700;font-size:13px}.good{color:var(--green)}.bad{color:var(--red)}
+small{color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:13px;margin-top:25px}
+@media(max-width:600px){.panel,.question{padding:14px}.math{font-size:16px}.head h1{line-height:1.2}}
+@media print{header{background:#17365d!important;-webkit-print-color-adjust:exact}.actions,.timer,.progress{display:none!important}body{background:white}.panel,.question{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+<div class="tag">TOÁN A.TRUNG · NĂM HỌC 2026–2027</div>
+<h1>ĐỀ KIỂM TRA GIỮA HỌC KÌ I</h1>
+<p><b>Môn: TOÁN 7</b></p>
+<div class="info"><span class="pill">Thời gian: 90 phút</span><span class="pill">Tổng điểm: 10</span><span class="pill">Làm bài trực tuyến</span></div>
+</div></header>
+<main>
+<section class="panel">
+<div class="topbar"><div><b>Thông tin thí sinh</b><div class="hint">Điền họ tên trước khi bắt đầu làm bài.</div></div><div class="timer" id="timer">90:00</div></div>
+<div class="student"><label>Họ và tên<input id="student" type="text" placeholder="Nhập họ và tên học sinh"></label><label style="max-width:180px">Lớp<input id="className" type="text" placeholder="Ví dụ: 7A"></label></div>
+<div class="topbar" style="margin-top:14px"><small id="progressText">Đã trả lời 0/15 ý chấm tự động</small><small id="saveText">Bài làm được lưu trên trình duyệt này</small></div>
+<div class="progress"><span id="progressBar"></span></div>
+</section>
+
+<h2 class="section-title">Bài 1. Thực hiện phép tính <small>(2,0 điểm)</small></h2>
+<p class="section-note">Nhập kết quả cuối cùng. Có thể nhập phân số hoặc số thập phân.</p>
+<div class="question" data-q="b1a"><div class="qhead"><span class="qnum">Câu 1a</span><span class="points">0,5 điểm</span></div><div class="math">7/3 − 5/16 − 10/3 − 11/16 + 3/4</div><label>Đáp án<input type="text" data-answer="b1a" placeholder="Ví dụ: -41/77"></label></div>
+<div class="question" data-q="b1b"><div class="qhead"><span class="qnum">Câu 1b</span><span class="points">0,5 điểm</span></div><div class="math">(2/5)³ · (5/3)³ + (−1)³ · 2026⁰</div><label>Đáp án<input type="text" data-answer="b1b" placeholder="Nhập kết quả"></label></div>
+<div class="question" data-q="b1c"><div class="qhead"><span class="qnum">Câu 1c</span><span class="points">0,5 điểm</span></div><div class="math">5/7 · (−4/9) − 5/7 · 5/9 + (2/11)⁶ : (2/11)⁵</div><label>Đáp án<input type="text" data-answer="b1c" placeholder="Nhập kết quả"></label></div>
+<div class="question" data-q="b1d"><div class="qhead"><span class="qnum">Câu 1d</span><span class="points">0,5 điểm</span></div><div class="math">3 − (1/3)³ + 1/27 + (−2026/2027)⁰</div><label>Đáp án<input type="text" data-answer="b1d" placeholder="Nhập kết quả"></label></div>
+
+<h2 class="section-title">Bài 2. Tìm x, biết <small>(2,0 điểm)</small></h2>
+<div class="question" data-q="b2a"><div class="qhead"><span class="qnum">Câu 2a</span><span class="points">0,5 điểm</span></div><div class="math">x − 2/3 = −2 1/6</div><label>Giá trị x<input type="text" data-answer="b2a" placeholder="Nhập x"></label></div>
+<div class="question" data-q="b2b"><div class="qhead"><span class="qnum">Câu 2b</span><span class="points">0,5 điểm</span></div><div class="math">2x − 0,6 = 1/3 x + 1,5</div><label>Giá trị x<input type="text" data-answer="b2b" placeholder="Nhập x"></label></div>
+<div class="question" data-q="b2c"><div class="qhead"><span class="qnum">Câu 2c</span><span class="points">0,5 điểm</span></div><div class="math">3x + 1⁹⁹ = (−5/7)²⁰²⁷ : (−5/7)²⁰²⁶</div><label>Giá trị x<input type="text" data-answer="b2c" placeholder="Nhập x"></label></div>
+<div class="question" data-q="b2d"><div class="qhead"><span class="qnum">Câu 2d</span><span class="points">0,5 điểm</span></div><div class="math">(x − 1/2)² − 9/25 = 0</div><label>Các giá trị x<input type="text" data-answer="b2d" placeholder="Nhập hai nghiệm, ví dụ: -0,1; 1,1"></label><div class="hint">Nếu có hai nghiệm, nhập cả hai, ngăn cách bằng dấu phẩy hoặc dấu chấm phẩy.</div></div>
+
+<h2 class="section-title">Bài 3. Bài toán thực tế <small>(2,0 điểm)</small></h2>
+<div class="question" data-q="b3a"><div class="qhead"><span class="qnum">Câu 3.1a</span><span class="points">0,5 điểm</span></div><p class="prompt">An mua 10 quyển vở giá 12.000 đồng/quyển và 6 bút bi giá 5.000 đồng/cây. Cửa hàng giảm giá 20% toàn bộ sản phẩm. Tính số tiền An được giảm.</p><label>Số tiền được giảm (đồng)<input type="text" data-answer="b3a" placeholder="Nhập số tiền"></label></div>
+<div class="question" data-q="b3b"><div class="qhead"><span class="qnum">Câu 3.1b</span><span class="points">0,5 điểm</span></div><p class="prompt">Nếu An mang theo 160.000 đồng, cửa hàng phải trả lại An bao nhiêu tiền?</p><label>Số tiền trả lại (đồng)<input type="text" data-answer="b3b" placeholder="Nhập số tiền"></label></div>
+<div class="question" data-q="b3c"><div class="qhead"><span class="qnum">Câu 3.2</span><span class="points">1,0 điểm</span></div><p class="prompt">Bà Ngọc gói 20 bánh chưng. Mỗi bánh nặng 0,75 kg, gồm 0,45 kg gạo; 0,125 kg đậu xanh; 0,04 kg lá dong, còn lại là thịt. Tính khối lượng thịt cần chuẩn bị cho 20 bánh, làm tròn với độ chính xác 0,5.</p><label>Khối lượng thịt (kg)<input type="text" data-answer="b3c" placeholder="Nhập kết quả sau khi làm tròn"></label></div>
+
+<h2 class="section-title">Bài 4. Hình học <small>(3,5 điểm)</small></h2>
+<p class="section-note">Với câu hỏi tính góc, chỉ nhập số đo, không cần ghi ký hiệu độ.</p>
+<div class="figure"><svg viewBox="0 0 520 230" width="520" role="img" aria-label="Hai đường thẳng cắt nhau tại O, góc xOt bằng 60 độ">
+<line x1="105" y1="35" x2="415" y2="195" stroke="#334155" stroke-width="3"/><line x1="105" y1="195" x2="415" y2="35" stroke="#334155" stroke-width="3"/>
+<circle cx="260" cy="115" r="4" fill="#17365d"/><text x="268" y="110" font-size="18" font-weight="bold">O</text>
+<text x="80" y="30" font-size="18">x</text><text x="425" y="207" font-size="18">y</text><text x="80" y="215" font-size="18">t</text><text x="425" y="30" font-size="18">z</text>
+<path d="M225 97 A40 40 0 0 1 225 133" fill="none" stroke="#2563eb" stroke-width="3"/><text x="178" y="119" font-size="17" fill="#2563eb">60°</text>
+</svg><figcaption>Hình 1 – Hai đường thẳng xy và tz cắt nhau tại O.</figcaption></div>
+<div class="question" data-q="b4a"><div class="qhead"><span class="qnum">Câu 4.1a</span><span class="points">0,5 điểm</span></div><p class="prompt">Biết góc xOt = 60°. Tính số đo góc zOy.</p><label>Góc zOy (độ)<input type="text" data-answer="b4a" placeholder="Nhập số đo"></label></div>
+<div class="question" data-q="b4b"><div class="qhead"><span class="qnum">Câu 4.1b</span><span class="points">0,5 điểm</span></div><p class="prompt">Tính số đo góc xOz.</p><label>Góc xOz (độ)<input type="text" data-answer="b4b" placeholder="Nhập số đo"></label></div>
+<div class="question" data-q="b4c"><div class="qhead"><span class="qnum">Câu 4.1c</span><span class="points">0,5 điểm</span></div><p class="prompt">Om là tia phân giác của góc xOz. Tính số đo góc mOy.</p><label>Góc mOy (độ)<input type="text" data-answer="b4c" placeholder="Nhập số đo"></label></div>
+<div class="figure"><svg viewBox="0 0 620 300" width="620" role="img" aria-label="Hai đường thẳng xy và mn cùng vuông góc với AB, đường cắt E C D F">
+<line x1="55" y1="95" x2="565" y2="95" stroke="#334155" stroke-width="3"/><line x1="55" y1="225" x2="565" y2="225" stroke="#334155" stroke-width="3"/>
+<line x1="420" y1="25" x2="420" y2="270" stroke="#334155" stroke-width="3"/><line x1="230" y1="22" x2="330" y2="278" stroke="#334155" stroke-width="3"/>
+<path d="M420 95 h-18 v18" fill="none" stroke="#334155" stroke-width="2"/><path d="M420 225 h-18 v18" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="35" y="87" font-size="18">x</text><text x="572" y="87" font-size="18">y</text><text x="35" y="218" font-size="18">m</text><text x="572" y="218" font-size="18">n</text>
+<text x="430" y="86" font-size="18">A</text><text x="430" y="218" font-size="18">B</text><text x="258" y="84" font-size="18">C</text><text x="307" y="218" font-size="18">D</text><text x="215" y="18" font-size="18">E</text><text x="336" y="285" font-size="18">F</text>
+<path d="M215 95 A36 36 0 0 1 242 62" fill="none" stroke="#2563eb" stroke-width="3"/><text x="190" y="73" font-size="17" fill="#2563eb">80°</text>
+</svg><figcaption>Hình 2 – xy và mn cùng vuông góc với AB; góc xCE = 80°.</figcaption></div>
+<div class="question" data-q="b4d"><div class="qhead"><span class="qnum">Câu 4.2b</span><span class="points">0,5 điểm</span></div><p class="prompt">Chứng minh xy // mn, sau đó tính số đo góc CDB.</p><label>Góc CDB (độ)<input type="text" data-answer="b4d" placeholder="Nhập số đo"></label></div>
+<div class="question" data-q="b4e"><div class="qhead"><span class="qnum">Câu 4.2c</span><span class="points">0,5 điểm</span></div><p class="prompt">Kẻ DH vuông góc với xy tại H. Tính số đo góc CDH.</p><label>Góc CDH (độ)<input type="text" data-answer="b4e" placeholder="Nhập số đo"></label></div>
+<div class="question" data-q="b4proof"><div class="qhead"><span class="qnum">Câu 4.2a – Trình bày chứng minh</span><span class="points">1,0 điểm · giáo viên chấm</span></div><p class="prompt">Viết giả thiết, kết luận và trình bày cách chứng minh xy // mn.</p><textarea id="proof" rows="4" placeholder="Nhập phần chứng minh của em..."></textarea><div class="hint">Phần chứng minh tự luận chưa được hệ thống tự động chấm điểm.</div></div>
+
+<h2 class="section-title">Bài 5. Câu hỏi nâng cao <small>(0,5 điểm)</small></h2>
+<div class="question" data-q="b5x"><div class="qhead"><span class="qnum">Bài 5</span><span class="points">0,5 điểm</span></div><div class="math">Tìm x, y ∈ ℕ*, biết: 2<sup>x−1</sup> + 3<sup>(y+1)²−2</sup> = 2188.</div><div class="student"><label>x<input type="text" data-answer="b5x" placeholder="Giá trị x"></label><label>y<input type="text" data-answer="b5y" placeholder="Giá trị y"></label></div></div>
+
+<section class="panel">
+<b>Kiểm tra trước khi nộp bài</b><p class="hint">Hệ thống tự chấm các câu nhập kết quả. Phần chứng minh hình học cần giáo viên xem và chấm riêng.</p>
+<div class="actions"><button class="primary" id="submitBtn">NỘP BÀI VÀ XEM KẾT QUẢ</button><button class="secondary" id="resetBtn">Làm lại từ đầu</button></div>
+</section>
+<section class="panel result" id="result">
+<h2 style="margin-top:0">Kết quả bài làm</h2><div class="score" id="score">0/10</div><p id="summary"></p><div id="details"></div>
+<div class="actions"><button class="secondary" onclick="window.print()">In kết quả</button></div>
+</section>
+<footer>Đề luyện tập trực tuyến được biên soạn từ tài liệu “2026.1 ĐỀ KIỂM TRA GIỮA HK1”.</footer>
+</main>
+<script>
+const keys={
+ b1a:{v:-1.25,p:.5,display:"−5/4"},b1b:{v:-19/27,p:.5,display:"−19/27"},b1c:{v:-41/77,p:.5,display:"−41/77"},b1d:{v:4,p:.5,display:"4"},
+ b2a:{v:-1.5,p:.5,display:"−3/2"},b2b:{v:1.26,p:.5,display:"1,26"},b2c:{v:-4/7,p:.5,display:"−4/7"},b2d:{v:[-0.1,1.1],p:.5,display:"−0,1 và 1,1"},
+ b3a:{v:30000,p:.5,display:"30.000 đồng"},b3b:{v:40000,p:.5,display:"40.000 đồng"},b3c:{v:3,p:1,display:"3 kg"},
+ b4a:{v:60,p:.5,display:"60°"},b4b:{v:120,p:.5,display:"120°"},b4c:{v:120,p:.5,display:"120°"},b4d:{v:100,p:.5,display:"100°"},b4e:{v:10,p:.5,display:"10°"},
+ b5x:{v:1,p:.25,display:"1"},b5y:{v:2,p:.25,display:"2"}
+};
+function norm(s){return String(s||"").trim().replace(/−/g,"-").replace(/,/g,".").replace(/\s/g,"")}
+function numeric(s){s=norm(s);if(!s)return NaN;if(/^[-+]?\d+\/[-+]?\d+$/.test(s)){let [a,b]=s.split("/").map(Number);return a/b}return Number(s)}
+function matches(key,val){
+ const spec=keys[key]; if(!spec)return false;
+ if(Array.isArray(spec.v)){
+  const nums=String(val||"").split(/[;,]/).map(numeric).filter(Number.isFinite);
+  return nums.length===2 && spec.v.every(v=>nums.some(n=>Math.abs(n-v)<1e-6));
+ }
+ const n=numeric(val);return Number.isFinite(n)&&Math.abs(n-spec.v)<1e-6;
+}
+const fields=[...document.querySelectorAll("[data-answer]")];
+function updateProgress(){let n=fields.filter(f=>f.value.trim()).length;document.getElementById("progressText").textContent=`Đã nhập ${n}/${fields.length} ô trả lời`;document.getElementById("progressBar").style.width=(n/fields.length*100)+"%";localStorage.setItem("toan7_mid_answers",JSON.stringify(Object.fromEntries(fields.map(f=>[f.dataset.answer,f.value]))));}
+fields.forEach(f=>f.addEventListener("input",updateProgress));
+try{const saved=JSON.parse(localStorage.getItem("toan7_mid_answers")||"{}");fields.forEach(f=>{if(saved[f.dataset.answer])f.value=saved[f.dataset.answer]});}catch(e){}
+document.getElementById("student").value=localStorage.getItem("toan7_student")||"";
+document.getElementById("student").addEventListener("input",e=>localStorage.setItem("toan7_student",e.target.value));
+updateProgress();
+let seconds=5400,started=false,ended=false;
+const timer=document.getElementById("timer");
+function tick(){if(ended)return;let m=Math.floor(seconds/60),s=seconds%60;timer.textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");timer.classList.toggle("warn",seconds<=300);if(seconds<=0){submit(true);return}seconds--;}
+const clock=setInterval(tick,1000);
+function submit(auto=false){
+ if(ended)return;
+ if(!auto&&!confirm("Em chắc chắn muốn nộp bài và xem kết quả?"))return;
+ ended=true;clearInterval(clock);fields.forEach(f=>f.disabled=true);document.getElementById("proof").disabled=true;document.getElementById("submitBtn").disabled=true;
+ let score=0,autoMax=0,correct=0,attempted=0,details=[];
+ Object.entries(keys).forEach(([k,spec])=>{autoMax+=spec.p;let f=document.querySelector(`[data-answer="${k}"]`);let val=f?.value||"";if(val.trim())attempted++;let ok=matches(k,val);if(ok){score+=spec.p;correct++}let q=document.querySelector(`[data-q="${k}"]`);if(q){q.classList.add(ok?"correct":"wrong");let m=document.createElement("div");m.className="mark "+(ok?"good":"bad");m.textContent=(ok?"✓ Đúng":"✗ Chưa đúng")+" · Đáp án: "+spec.display;q.appendChild(m)}details.push(`<p><b>${k.toUpperCase()}</b>: ${ok?"Đúng":"Chưa đúng"} — Đáp án ${spec.display}</p>`);});
+ const proof=document.getElementById("proof").value.trim();
+ document.getElementById("score").textContent=score.toFixed(2)+"/9 điểm tự động";
+ document.getElementById("summary").textContent=`${document.getElementById("student").value||"Học sinh"} · Đúng ${correct}/${Object.keys(keys).length} ý chấm tự động. Bài chứng minh: ${proof?"Đã nộp để giáo viên chấm.":"Chưa nhập."} Điểm cuối cùng sẽ được bổ sung sau khi chấm phần chứng minh (tối đa 1,0 điểm).`;
+ document.getElementById("details").innerHTML=details.join("");
+ document.getElementById("result").style.display="block";document.getElementById("result").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("submitBtn").addEventListener("click",()=>submit(false));
+document.getElementById("resetBtn").addEventListener("click",()=>{if(confirm("Xóa toàn bộ câu trả lời và làm lại từ đầu?")){localStorage.removeItem("toan7_mid_answers");localStorage.removeItem("toan7_student");location.reload()}});
+</script>
+</body></html>
